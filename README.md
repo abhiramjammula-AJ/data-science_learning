@@ -5,7 +5,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-Deep%20Learning-FF6F00?logo=tensorflow&logoColor=white)
 
-The notebooks and assignments from my data science course, arranged in learning order: Python and statistics first, then machine learning, deep learning, NLP and model deployment.
+The notebooks and assignments from the **ExcelR Data Scientist** course, arranged in learning order: Python and statistics first, then machine learning, deep learning, NLP and model deployment.
 
 **Author:** Abhiram Jammula · [LinkedIn](https://www.linkedin.com/in/abhiram-jammula-38937224b/) · My MSc projects are in [academics-projects](https://github.com/abhiramjammula-aj/academics-projects).
 
